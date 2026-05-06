@@ -1,0 +1,6 @@
+node_modules/
+.env
+.env.backup
+package-lock.json
+activity
+activity1
